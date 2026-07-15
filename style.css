@@ -1,0 +1,81 @@
+/* ==========================================
+ Reset base
+=========================================== */
+* {
+ box-sizing: border-box;
+}
+
+
+        body { /* NOME DA FONTEE COR e cor da letra */
+            font-family:Jaini;
+     
+            background-color: #f7f7f7;
+;
+            color: #574848;
+            margin: 0;
+            padding: 0;
+        }
+        /* ==========================================
+ Cabeçalho
+=========================================== */
+          /*ta definindo acor defundo a cor do primeiro e utimo quadrado centralisar tirar a margem*/
+        header {      
+         background-color: #7B080A;
+            color: #fafafa;
+            text-align: center;
+            padding: 40px 20px;
+        }
+ /*deicha mais  centralizada*/
+        header h1 {
+ font-size: 36px;
+ margin: 0 0 10px 0;
+}
+
+header p {
+ font-size: 16px;
+ opacity: 0.85;
+ margin: 0;
+}
+/* ==========================================
+Conteúdo principal
+=========================================== */
+main {/* centralisa o texto*/
+ max-width: 800px;
+ margin: 30px auto;
+ padding: 0 20px;
+}
+section {/* deicha dentro de um quadrado bonito*/
+ background-color: #ffffff;
+ border-radius: 8px;
+ padding: 24px;
+ margin-bottom: 20px;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+section h2 {/*ta definindo a cor do sub titulo e a linha*/
+ color:#7B080A;
+ font-size: 22px;
+ border-bottom: 3px solid #7B080A;
+ padding-bottom: 8px;
+ margin-bottom: 16px;
+}
+
+ul {/* ta definindo se vai ficar no meio do quarado ou no começo*/
+ padding-left: 20px;
+ line-height: 1.8;
+}
+
+/* ==========================================
+ Rodapé
+=========================================== */
+footer {
+ background-color: #7B080A;
+ color: #cccccc;
+ text-align: center;
+ padding: 20px;
+ margin-top: 40px;
+ font-size: 14px;
+}
+
+
+    
+           
